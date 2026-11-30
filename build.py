@@ -10,7 +10,7 @@ from urllib.parse import urlparse
 import markdown
 
 ROOT = pathlib.Path(__file__).parent
-DOMAIN = "https://yigitk75.github.io/influvia-site"  # geçici; alan adı alınınca influvia.app (+ CNAME dosyası)
+DOMAIN = "https://influvia.app"  # GitHub Pages özel alan adı; CNAME dosyası buradan üretilir
 SUPPORT = "destek@moonnect.com"
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.moonnect.app"
 APPSTORE_URL = "https://apps.apple.com/tr/app/influvia/id6844075588"
@@ -128,6 +128,9 @@ write("404.html", page("Sayfa bulunamadı — Influvia", "Sayfa bulunamadı",
 
 # 5) Diğer dosyalar
 (ROOT / ".nojekyll").write_text("")
+host = urlparse(DOMAIN).hostname
+if not host.endswith("github.io"):
+    (ROOT / "CNAME").write_text(host + "\n")
 (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
     + "".join(f"<url><loc>{DOMAIN}/{p}</loc></url>" for p in ["", "gizlilik/", "hesap-silme/", "kullanim-kosullari/"]) + "</urlset>")
