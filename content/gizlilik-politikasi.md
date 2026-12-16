@@ -42,7 +42,7 @@ Verilerini öncelikle seninle aramızdaki kullanım sözleşmesini yerine getirm
 
 ## 5. Verilerini kimlerle paylaşıyoruz?
 
-Verilerin hizmeti sunabilmemiz için gerekli olan veri işleyicilerle paylaşılır: veritabanı, kimlik doğrulama ve dosya depolama için Supabase; uygulama derleme ve anlık bildirim altyapısı için Expo; Android bildirimleri için Firebase Cloud Messaging (Google); Instagram bağlantısı için Meta Platforms; içerik analizi için gönderdiğin dosyanın işlendiği yapay zekâ servis sağlayıcısı. Bu sağlayıcılar verilerini yalnızca bizim talimatımızla ve hizmeti sunmak için işler. Bunlara ek olarak, bir UGC görevinde onaylanan videon, başvurduğun kampanyanın markasıyla paylaşılır.
+Verilerin hizmeti sunabilmemiz için gerekli olan veri işleyicilerle paylaşılır: veritabanı, kimlik doğrulama ve dosya depolama için Supabase; uygulama derleme ve anlık bildirim altyapısı için Expo; Android bildirimleri için Firebase Cloud Messaging (Google); iPhone bildirimleri için Apple Push Notification service (Apple); Instagram bağlantısı için Meta Platforms; içerik analizi için gönderdiğin dosyanın işlendiği yapay zekâ servis sağlayıcısı. Bu sağlayıcılar verilerini yalnızca bizim talimatımızla ve hizmeti sunmak için işler. Bunlara ek olarak, bir UGC görevinde onaylanan videon, başvurduğun kampanyanın markasıyla paylaşılır.
 
 Bir kampanyaya başvurduğunda profilin, Instagram istatistiklerin ve gönderdiğin içerik bağlantısı ilgili markayla paylaşılır; bu, hizmetin doğası gereğidir. Kişisel verilerini hiçbir koşulda satmayız ve reklam amaçlı üçüncü taraflarla paylaşmayız. Yasal bir zorunluluk veya yetkili bir makamın talebi hâlinde gerekli verileri paylaşabiliriz.
 

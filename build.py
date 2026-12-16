@@ -13,6 +13,7 @@ ROOT = pathlib.Path(__file__).parent
 DOMAIN = "https://yigitk75.github.io/influvia-site"  # geçici; alan adı alınınca influvia.app (+ CNAME dosyası)
 SUPPORT = "destek@moonnect.com"
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.moonnect.app"
+APPSTORE_URL = "https://apps.apple.com/tr/app/influvia/id6844075588"
 BASE = urlparse(DOMAIN).path.rstrip("/") + "/"  # 404 sayfası için kök yolu
 
 # Sayfadaki görsel adı -> assets/ içindeki dosya
@@ -38,8 +39,11 @@ def fill(html, p, home):
     """p: assets ve yasal sayfalar için yol öneki; home: ana sayfa bağlantısı."""
     html = re.sub(r"IMG:([a-z0-9-]+)", lambda m: f"{p}assets/{IMG[m.group(1)]}", html)
     h = "" if home == "#" else home
-    return (html.replace('"PLAY"', f'"{PLAY_URL}"').replace("{HOME}", home).replace("{H}", h)
+    return (html.replace('"PLAY"', f'"{PLAY_URL}"').replace('"APPSTORE"', f'"{APPSTORE_URL}"').replace("{HOME}", home).replace("{H}", h)
                 .replace("{P}", p).replace("{SUPPORT}", SUPPORT))
+
+
+STORE_JS = """(function(){var u=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(u)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);if(!ios)return;document.querySelectorAll('a[data-store]').forEach(function(a){a.href='APPSTORE'})})();""".replace("APPSTORE", APPSTORE_URL)
 
 
 def page(title, desc, body, p="", home="#", canonical="", extra_head="", script="", robots=""):
@@ -68,7 +72,7 @@ def page(title, desc, body, p="", home="#", canonical="", extra_head="", script=
 </head>
 <body>
 {nav}{body}{foot}
-{f"<script>{script}</script>" if script else ""}
+<script>{STORE_JS}{script}</script>
 </body>
 </html>
 """
@@ -81,7 +85,7 @@ def write(rel, html):
 
 
 # 1) Tek sayfa
-JSONLD = f"""<script type="application/ld+json">{{"@context":"https://schema.org","@type":"MobileApplication","name":"Influvia","operatingSystem":"Android","applicationCategory":"BusinessApplication","description":"İçerik üreticileri için kampanya uygulaması: açık marka kampanyalarını gör, tek dokunuşla başvur, içeriğini teslim et, ödemeni takip et.","offers":{{"@type":"Offer","price":"0","priceCurrency":"TRY"}},"installUrl":"{PLAY_URL}","publisher":{{"@type":"Organization","name":"Moonnect Digital, LLC","url":"https://moonnect.com"}}}}</script>
+JSONLD = f"""<script type="application/ld+json">{{"@context":"https://schema.org","@type":"MobileApplication","name":"Influvia","operatingSystem":"Android, iOS","applicationCategory":"BusinessApplication","description":"İçerik üreticileri için kampanya uygulaması: açık marka kampanyalarını gör, tek dokunuşla başvur, içeriğini teslim et, ödemeni takip et.","offers":{{"@type":"Offer","price":"0","priceCurrency":"TRY"}},"installUrl":"{PLAY_URL}","sameAs":["{PLAY_URL}","{APPSTORE_URL}"],"publisher":{{"@type":"Organization","name":"Moonnect Digital, LLC","url":"https://moonnect.com"}}}}</script>
 <link rel="preload" href="assets/planet.webp" as="image">
 """
 home_body = fill(src("home.html"), "", "#")
