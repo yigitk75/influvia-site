@@ -1,6 +1,6 @@
 # Influvia Gizlilik Politikası
 
-**Son güncelleme:** 17 Kasım 2026
+**Son güncelleme:** 28 Aralık 2026
 **Veri sorumlusu:** Moonnect Digital, LLC — 30 N. Gould St., Sheridan, WY 82801, ABD (İstanbul, Türkiye'de de faaliyet göstermektedir)
 **İletişim:** destek@moonnect.com · influvia.io
 
@@ -20,6 +20,8 @@ Influvia, içerik üreticilerini (talent) markaların kampanyalarıyla buluştur
 
 **İçerik analizi.** Galerinden seçtiğin bir fotoğraf veya videoyu yapay zekâ destekli içerik analizi için gönderebilirsin. Galeriye yalnızca senin seçtiğin dosya için, cihazının kendi seçici ekranı üzerinden erişilir; kamera veya mikrofona erişmeyiz. Gönderdiğin dosya ve analiz sonucu hesabına bağlı olarak saklanır.
 
+**Profil analizi.** Profil analizi istediğinde ya da hesabın onaylandığında, Instagram profilindeki herkese açık Reels videoların, açıklamaları ve görünen yorumları bir yapay zekâ aracıyla (OpenAI ChatGPT) incelenir ve sana özel bir rapor hazırlanır. Bunun için Instagram kullanıcı adın ve incelenecek videoların bağlantıları bir çalışma tablosu (Google Tablolar) üzerinden bu araca iletilir. Instagram hesabını bağladıysan bağlantıdan aldığımız rakamlar (izlenme, erişim, kaydetme, paylaşım gibi) bu araca gönderilmez; rapora bizim sistemimizde eklenir. Rapor, ekibimiz kontrol ettikten sonra uygulamada sana gösterilir ve hesabına bağlı olarak saklanır.
+
 **Kampanya videoları (UGC ve taslaklar).** Bir UGC görevine ya da paylaşım öncesi taslak onayı isteyen bir kampanyaya kabul edildiğinde, uygulamadan yüklediğin videolar hesabına bağlı olarak saklanır ve Moonnect ekibi tarafından incelenir. Taslak videolar yalnızca onay süreci için kullanılır. Onaylanan UGC videoları, kampanya brifinde belirtilen kullanım amacıyla ilgili markaya teslim edilir.
 
 **Uygulama içi etkinlik.** Hedeflerin ve görevlerin, akademi ilerlemen, destek mesajların, bildirimlerin ve bildirim gönderebilmemiz için cihazının anlık bildirim token'ı (Expo / Firebase Cloud Messaging) saklanır.
@@ -34,7 +36,7 @@ Bu verileri şu amaçlarla kullanırız: profilini markalara doğru biçimde sun
 
 Instagram verilerini satmayız, reklam amacıyla kullanmayız ve Meta'nın Platform Şartları ile Geliştirici Politikaları'na aykırı biçimde üçüncü taraflara aktarmayız. Bu veriler yalnızca yukarıdaki amaçlarla, başvurduğun kampanyaların markalarına ve Influvia ekibine gösterilir.
 
-İzni istediğin zaman geri alabilirsin. Uygulamada Profil ekranından Instagram bağlantısını kaldırdığında erişim token'ın, istatistiklerin ve anlık görüntülerin sistemimizden silinir. Ayrıca Instagram uygulamasında Ayarlar → Hesap Merkezi → Uygulamalar ve web siteleri yolunu izleyerek Influvia'nın yetkisini Meta tarafında da kaldırabilirsin. Instagram verileri Meta'nın kendi gizlilik politikasına da tabidir.
+İzni istediğin zaman geri alabilirsin. Profil → Instagram Bağlantısı ekranındaki "Bağlantıyı kaldır" seçeneğini kullandığında erişim token'ın, Instagram'dan aldığımız günlük istatistiklerin ve kitle bilgilerin sistemimizden hemen silinir. Kullandığın sürümde bu seçenek yoksa destek@moonnect.com adresine yazman yeterlidir; talebini en geç 30 gün içinde tamamlarız. Hazırlanmış profil analizi raporların ve Influvia Skoru için tutulan günlük anlık görüntüler, silinmesini istediğinde ya da hesabını sildiğinde silinir. Ayrıca Instagram uygulamasında Ayarlar → Hesap Merkezi → Uygulamalar ve web siteleri yolunu izleyerek Influvia'nın yetkisini Meta tarafında da kaldırabilirsin. Instagram verileri Meta'nın kendi gizlilik politikasına da tabidir.
 
 ## 4. Verileri neden ve hangi hukuki dayanakla işliyoruz?
 
@@ -42,7 +44,7 @@ Verilerini öncelikle seninle aramızdaki kullanım sözleşmesini yerine getirm
 
 ## 5. Verilerini kimlerle paylaşıyoruz?
 
-Verilerin hizmeti sunabilmemiz için gerekli olan veri işleyicilerle paylaşılır: veritabanı, kimlik doğrulama ve dosya depolama için Supabase; uygulama derleme ve anlık bildirim altyapısı için Expo; Android bildirimleri için Firebase Cloud Messaging (Google); iPhone bildirimleri için Apple Push Notification service (Apple); Instagram bağlantısı için Meta Platforms; içerik analizi için gönderdiğin dosyanın işlendiği yapay zekâ servis sağlayıcısı. Bu sağlayıcılar verilerini yalnızca bizim talimatımızla ve hizmeti sunmak için işler. Bunlara ek olarak, bir UGC görevinde onaylanan videon, başvurduğun kampanyanın markasıyla paylaşılır.
+Verilerin hizmeti sunabilmemiz için gerekli olan veri işleyicilerle paylaşılır: veritabanı, kimlik doğrulama ve dosya depolama için Supabase; uygulama derleme ve anlık bildirim altyapısı için Expo; Android bildirimleri için Firebase Cloud Messaging (Google); iPhone bildirimleri için Apple Push Notification service (Apple); Instagram bağlantısı için Meta Platforms; içerik analizi için gönderdiğin dosyanın işlendiği yapay zekâ servis sağlayıcısı; profil analizi için OpenAI (ChatGPT) ve Google (Google Tablolar). Bu sağlayıcılar verilerini yalnızca bizim talimatımızla ve hizmeti sunmak için işler. Bunlara ek olarak, bir UGC görevinde onaylanan videon, başvurduğun kampanyanın markasıyla paylaşılır.
 
 Bir kampanyaya başvurduğunda profilin, Instagram istatistiklerin ve gönderdiğin içerik bağlantısı ilgili markayla paylaşılır; bu, hizmetin doğası gereğidir. Kişisel verilerini hiçbir koşulda satmayız ve reklam amaçlı üçüncü taraflarla paylaşmayız. Yasal bir zorunluluk veya yetkili bir makamın talebi hâlinde gerekli verileri paylaşabiliriz.
 
@@ -50,7 +52,7 @@ Veri işleyicilerimizin bir kısmı Türkiye dışında bulunduğundan verilerin
 
 ## 6. Verilerini ne kadar süreyle saklıyoruz?
 
-Verilerini hesabın aktif olduğu sürece saklarız. Instagram erişim token'ın ve buna bağlı veriler, Instagram bağlantısını kaldırdığında veya hesabını sildiğinde silinir. Hesabını sildiğinde 7. bölümde açıklanan tüm veriler derhal ve kalıcı olarak silinir. Yalnızca yasal veya muhasebesel nedenlerle saklanması zorunlu olan kayıtlar (örneğin tamamlanmış kampanyalara ait ödeme kayıtları) ilgili mevzuatın öngördüğü süre boyunca, mümkün olduğunca anonimleştirilerek tutulur.
+Verilerini hesabın aktif olduğu sürece saklarız. Instagram erişim token'ın, günlük istatistiklerin ve kitle bilgilerin, Instagram bağlantısını kaldırdığında veya hesabını sildiğinde silinir. Hesabını sildiğinde 7. bölümde açıklanan tüm veriler derhal ve kalıcı olarak silinir. Yalnızca yasal veya muhasebesel nedenlerle saklanması zorunlu olan kayıtlar (örneğin tamamlanmış kampanyalara ait ödeme kayıtları) ilgili mevzuatın öngördüğü süre boyunca, mümkün olduğunca anonimleştirilerek tutulur.
 
 ## 7. Veri silme
 
