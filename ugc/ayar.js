@@ -1,0 +1,1 @@
+window.UGC_AYAR={url:"https://cnatdyomxqhfjysdxbey.supabase.co",anahtar:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNuYXRkeW9teHFoZmp5c2R4YmV5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI3Mzg2OTAsImV4cCI6MjA5ODMxNDY5MH0.Yehusz4ypu2TkF4DhWHSFwn7xW6dFTrdSISycmWfeho"};
